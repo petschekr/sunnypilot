@@ -31,6 +31,7 @@ dependencies = [
   "Cython",  # acados solver python bindings
   "comma-deps-ffmpeg",
   "comma-deps-zstd",
+  "comma-deps-zeromq",
   "comma-deps-json11",
   "comma-deps-gcc-arm-none-eabi",
 
@@ -45,6 +46,7 @@ dependencies = [
   "pyzmq",  # sunnypilot/system/statsd, sunnypilot/sunnylink/statsd
 
   # these should be removed
+  "pyzmq",
   "setproctitle",
   "jeepney",
   "zstandard",  # this can go once we're on Python 3.14+
